@@ -1,0 +1,70 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background-color: #ffffff;
+}
+
+.app {
+  border: 1px solid #ccc;
+  padding: 15px;
+  max-width: 400px;
+}
+
+.header h1 {
+  font-size: 1.2rem;
+  margin-top: 0;
+}
+
+.stats {
+  margin-bottom: 20px;
+}
+
+.stat-card {
+  display: inline-block;
+  margin-right: 15px;
+  font-size: 0.9rem;
+}
+
+.stat-value {
+  font-weight: bold;
+}
+
+.winner-display-box {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+.moves-container {
+  margin-bottom: 20px;
+}
+
+.move-btn {
+  padding: 10px 15px;
+  margin-right: 5px;
+  cursor: pointer;
+}
+
+.history-section {
+  margin-top: 20px;
+  font-size: 0.8rem;
+}
+
+.history-list {
+  border-top: 1px solid #eee;
+  padding-top: 10px;
+}
+
+.history-item {
+  margin-bottom: 5px;
+}
+
+.res-win { color: green; }
+.res-loss { color: red; }
+.res-tie { color: gray; }
+
+.reset-btn {
+  margin-top: 20px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
