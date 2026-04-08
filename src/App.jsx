@@ -59,7 +59,7 @@ function App() {
   return (
     <div className="app">
       <div className="header">
-        <h1>BATTLE PO-KO</h1>
+        <h1>Rock Papper Scissor</h1>
       </div>
 
       <div className="stats">
